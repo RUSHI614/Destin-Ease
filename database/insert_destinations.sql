@@ -1,0 +1,91 @@
+-- Insert destinations data
+INSERT INTO destinations (name, state, image, banner_image, best_time, duration, highlights, places, description, status) VALUES
+('Leh', 'Ladakh', 'leh.jpg', 'leh_banner.jpg', 'May – September', '06 Days / 05 Nights', 
+'Leh offers stunning Himalayan views, Buddhist monasteries, and high-altitude adventure. A spiritual yet thrilling destination.',
+'Magnetic Hill, Pangong Lake, Nubra Valley, Hemis Monastery, Khardung La',
+'Experience the breathtaking landscapes of Ladakh, where ancient Buddhist culture meets dramatic mountain scenery. From the serene Pangong Lake to the challenging Khardung La pass, Leh offers an unforgettable adventure in the Himalayas.',
+'active'),
+
+('Ayodhya', 'Uttar Pradesh', 'Ayodhya.jpg', 'ayodhya_banner.jpg', 'October – March', '03 Days / 02 Nights',
+'Ayodhya, the birthplace of Lord Ram, is a hub of devotion, spirituality, and culture.',
+'Ram Janmabhoomi, Hanuman Garhi, Kanak Bhawan, Saryu River Ghats',
+'Discover the spiritual heart of India in Ayodhya, where ancient temples and sacred ghats tell the story of Lord Ram. Experience the divine atmosphere and rich cultural heritage of this holy city.',
+'active'),
+
+('Goa', 'Goa', 'goa.jpg', 'goa_banner.jpg', 'November – February', '05 Days / 04 Nights',
+'Goa is India''s ultimate beach destination with vibrant nightlife and Portuguese heritage.',
+'Baga Beach, Fort Aguada, Basilica of Bom Jesus, Palolem Beach',
+'Welcome to Goa, where golden beaches meet Portuguese architecture. Enjoy water sports, explore historic churches, and experience the unique blend of Indian and Portuguese cultures.',
+'active'),
+
+('Mumbai', 'Maharashtra', 'mumbai.jpg', 'mumbai_banner.jpg', 'October – February', '04 Days / 03 Nights',
+'Mumbai is the financial capital and heart of Bollywood, known for its spirit, sea views, and street food.',
+'Gateway of India, Marine Drive, Elephanta Caves, Colaba Causeway',
+'Experience the energy of Mumbai, India''s city of dreams. From the iconic Gateway of India to the bustling streets of Colaba, discover the perfect blend of history, culture, and modern life.',
+'active'),
+
+('Varanasi', 'Uttar Pradesh', 'varansi.jpg', 'varanasi_banner.jpg', 'October – March', '03 Days / 02 Nights',
+'One of the world''s oldest cities, Varanasi is known for its ghats, temples, and spiritual aura.',
+'Kashi Vishwanath Temple, Dashashwamedh Ghat, Ganga Aarti, Sarnath',
+'Immerse yourself in the spiritual essence of Varanasi, where ancient traditions come alive on the banks of the Ganges. Experience the mesmerizing Ganga Aarti and explore the city''s sacred temples.',
+'active'),
+
+('Coorg', 'Karnataka', 'Coorg.jpg', 'coorg_banner.jpg', 'October – March', '03 Days / 02 Nights',
+'Coorg is known as the Scotland of India for its lush green hills, coffee plantations, and misty landscapes.',
+'Abbey Falls, Raja''s Seat, Madikeri Fort, Coffee Plantations, Dubare Elephant Camp',
+'Discover the misty hills of Coorg, where coffee plantations and spice gardens create a paradise for nature lovers. Experience the perfect blend of adventure and tranquility.',
+'active'),
+
+('Andaman', 'Andaman and Nicobar Islands', 'Andaman.jpg', 'andaman_banner.jpg', 'November – April', '05 Days / 04 Nights',
+'The Andaman Islands offer crystal-clear waters, white sandy beaches, and vibrant marine life.',
+'Havelock Island, Radhanagar Beach, Cellular Jail, Neil Island, Snorkeling in Elephant Beach',
+'Explore the tropical paradise of Andaman Islands, where pristine beaches and rich marine life create an unforgettable experience. From water sports to historical sites, there''s something for everyone.',
+'active'),
+
+('Dwarka', 'Gujarat', 'Dwarka.jpg', 'dwarka_banner.jpg', 'October – March', '04 Days / 03 Nights',
+'Dwarka, the sacred city of Lord Krishna, blends coastal beauty with mythological richness and spiritual peace.',
+'Dwarkadhish Temple, Bet Dwarka, Rukmini Devi Temple, Nageshwar Jyotirlinga, Gomti Ghat',
+'Visit the ancient city of Dwarka, where spirituality meets coastal charm. Explore the magnificent Dwarkadhish Temple and experience the divine atmosphere of this sacred city.',
+'active'),
+
+('Darjeeling', 'West Bengal', 'Darjeeling.jpg', 'darjeeling_banner.jpg', 'March – May & October – December', '04 Days / 03 Nights',
+'Darjeeling is a charming hill station known for its tea gardens, mountain views, and the heritage toy train.',
+'Tiger Hill, Batasia Loop, Ghoom Monastery, Darjeeling Himalayan Railway, Tea Estates',
+'Experience the magic of Darjeeling, where tea gardens meet snow-capped mountains. Take a ride on the famous toy train and witness the spectacular sunrise at Tiger Hill.',
+'active'),
+
+('Rishikesh', 'Uttarakhand', 'Rishikesh.jpg', 'rishikesh_banner.jpg', 'September – November & February – May', '03 Days / 02 Nights',
+'Rishikesh is a spiritual and adventure hub offering yoga, Ganga aarti, and thrilling river rafting experiences.',
+'Lakshman Jhula, Triveni Ghat, Beatles Ashram, White Water Rafting, Parmarth Niketan',
+'Discover Rishikesh, the yoga capital of the world, where spirituality meets adventure. From river rafting to yoga retreats, experience the perfect blend of thrill and tranquility.',
+'active'),
+
+('Manali', 'Himachal Pradesh', 'manali.jpg', 'manali_banner.jpg', 'October – February (snow), March – June (pleasant weather)', '05 Days / 04 Nights',
+'Manali is a beautiful hill station famous for snow-capped mountains, adventure sports, and serene landscapes.',
+'Solang Valley, Rohtang Pass, Hidimba Temple, Mall Road, Manu Temple',
+'Welcome to Manali, where adventure meets natural beauty. From skiing in Solang Valley to exploring ancient temples, experience the perfect mountain getaway.',
+'active'),
+
+('Hampi', 'Karnataka', 'Hampi.jpg', 'hampi_banner.jpg', 'October – February', '03 Days / 02 Nights',
+'Hampi, a UNESCO World Heritage Site, is known for its ancient ruins, temples, and boulder-strewn landscapes.',
+'Virupaksha Temple, Vittala Temple, Hampi Bazaar, Lotus Mahal, Elephant Stables',
+'Step back in time in Hampi, where ancient ruins tell the story of a glorious empire. Explore the magnificent temples and experience the rich history of this UNESCO World Heritage Site.',
+'active'),
+
+('Jaisalmer', 'Rajasthan', 'Jaisalmer.jpg', 'jaisalmer_banner.jpg', 'October – March', '04 Days / 03 Nights',
+'Jaisalmer, the Golden City, is famous for its yellow sandstone architecture and vast desert experiences.',
+'Jaisalmer Fort, Sam Sand Dunes, Patwon Ki Haveli, Gadisar Lake, Desert Safari',
+'Experience the magic of Jaisalmer, where golden fortresses rise from the desert sands. From camel safaris to exploring ancient havelis, discover the charm of the Golden City.',
+'active'),
+
+('Pondicherry', 'Puducherry', 'Pondicherry.jpg', 'pondicherry_banner.jpg', 'October – March', '03 Days / 02 Nights',
+'Pondicherry is a serene coastal town known for its French architecture, spiritual vibes, and relaxed beaches.',
+'Promenade Beach, Auroville, Sri Aurobindo Ashram, White Town, Paradise Beach',
+'Discover the French charm of Pondicherry, where colonial architecture meets spiritual tranquility. From serene beaches to the experimental township of Auroville, experience a unique blend of cultures.',
+'active'),
+
+('Shimla', 'Himachal Pradesh', 'Shimla.jpg', 'shimla_banner.jpg', 'March – June & December – February (for snow)', '04 Days / 03 Nights',
+'Shimla, the Queen of Hills, offers colonial charm, snow-covered views, and peaceful mountain vibes.',
+'Ridge, Mall Road, Kufri, Jakhoo Temple, Christ Church',
+'Visit Shimla, the Queen of Hills, where colonial architecture meets natural beauty. From the famous Mall Road to the snow-covered slopes of Kufri, experience the perfect hill station getaway.',
+'active'); 

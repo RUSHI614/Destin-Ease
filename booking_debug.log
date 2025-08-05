@@ -1,0 +1,649 @@
+=== New Booking Request ===
+[2025-05-14 17:48:53] Session started
+[2025-05-14 17:48:53] REQUEST_METHOD: POST
+[2025-05-14 17:48:53] POST data: Array
+(
+    [full_name] => Rushi Raval
+    [email] => rushiraval1011@gmail.com
+    [phone] => 1122336665
+    [gender] => male
+    [dob] => 2025-05-06
+    [street] => G
+    [city] => Mehsana
+    [state] => Gujarat
+    [zip] => 384012
+)
+
+[2025-05-14 17:48:53] SESSION data: Array
+(
+    [loggedin] => 1
+    [id] => 1
+    [username] => Rushi_Raval
+    [email] => rbr@gmail.com
+    [mobile] => 1452369874
+    [search_from] => Kherva
+    [search_to] => Shankheswar
+    [search_departure_date] => 2025-05-14
+    [search_return_date] => 2025-05-22
+    [search_members] => 1
+    [last_regeneration] => 1747237706
+)
+
+[2025-05-14 17:48:53] Session status: 2
+[2025-05-14 17:48:53] Session ID: 07j37gieu2fjs0rt4sn472pp95
+[2025-05-14 17:48:53] Session loggedin value type: boolean
+[2025-05-14 17:48:53] Session loggedin value: true
+[2025-05-14 17:48:53] Login check passed. Proceeding with booking...
+[2025-05-14 17:48:53] User ID from session: 1
+[2025-05-14 17:48:53] Request Method: POST
+[2025-05-14 17:48:53] POST Data: Array
+(
+    [full_name] => Rushi Raval
+    [email] => rushiraval1011@gmail.com
+    [phone] => 1122336665
+    [gender] => male
+    [dob] => 2025-05-06
+    [street] => G
+    [city] => Mehsana
+    [state] => Gujarat
+    [zip] => 384012
+)
+
+[2025-05-14 17:48:53] Session Data: Array
+(
+    [loggedin] => 1
+    [id] => 1
+    [username] => Rushi_Raval
+    [email] => rbr@gmail.com
+    [mobile] => 1452369874
+    [search_from] => Kherva
+    [search_to] => Shankheswar
+    [search_departure_date] => 2025-05-14
+    [search_return_date] => 2025-05-22
+    [search_members] => 1
+    [last_regeneration] => 1747237706
+)
+
+[2025-05-14 17:48:53] Database configuration included
+[2025-05-14 17:48:53] Database connection successful
+[2025-05-14 17:48:53] Processing POST request
+[2025-05-14 17:48:53] Raw POST data: full_name=Rushi+Raval&email=rushiraval1011%40gmail.com&phone=1122336665&gender=male&dob=2025-05-06&street=G&city=Mehsana&state=Gujarat&zip=384012
+[2025-05-14 17:48:53] Starting transaction
+[2025-05-14 17:48:53] Sanitized form data:
+[2025-05-14 17:48:53] Full Name: Rushi Raval
+[2025-05-14 17:48:53] Email: rushiraval1011@gmail.com
+[2025-05-14 17:48:53] Phone: 1122336665
+[2025-05-14 17:48:53] Gender: male
+[2025-05-14 17:48:53] DOB: 2025-05-06
+[2025-05-14 17:48:53] Street: G
+[2025-05-14 17:48:53] City: Mehsana
+[2025-05-14 17:48:53] State: Gujarat
+[2025-05-14 17:48:53] ZIP: 384012
+[2025-05-14 17:48:53] Generated Booking ID: 1747237733213
+[2025-05-14 17:48:53] Preparing booking SQL: INSERT INTO bookings (user_id, booking_type, booking_id, booking_date, status) 
+                       VALUES (?, 'hotel', ?, CURDATE(), 'pending')
+[2025-05-14 17:48:53] Binding booking parameters: user_id=1, booking_id=1747237733213
+[2025-05-14 17:48:53] Executing booking insert
+[2025-05-14 17:48:53] Last Inserted Booking ID: 8
+[2025-05-14 17:48:53] Preparing details SQL: INSERT INTO booking_details (booking_id, full_name, email, phone, gender, 
+                       date_of_birth, street_address, city, state, zip_code) 
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-14 17:48:53] Converted DOB to MySQL format: 2025-05-06
+[2025-05-14 17:48:53] Binding details parameters
+[2025-05-14 17:48:53] Executing details insert
+[2025-05-14 17:48:53] Successfully inserted booking details
+[2025-05-14 17:48:53] Transaction committed successfully
+[2025-05-14 17:48:53] Redirecting to booking_success.php
+[2025-05-15 21:14:54] POST request received in process_train_booking.php
+[2025-05-15 21:14:54] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:14:54] User details not found in session, redirecting to booking_details.php
+[2025-05-15 21:16:13] POST request received in process_train_booking.php
+[2025-05-15 21:16:13] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:16:13] Fetching user details from database for user_id: 1
+[2025-05-15 21:17:06] POST request received in process_train_booking.php
+[2025-05-15 21:17:06] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:17:06] Fetching user details from database for user_id: 1
+[2025-05-15 21:17:06] User details fetched from database: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:17:06] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:17:06] Starting transaction...
+[2025-05-15 21:17:06] Generated booking_id: 1747336626942
+[2025-05-15 21:17:06] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:17:37] POST request received in process_train_booking.php
+[2025-05-15 21:17:37] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:17:37] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:17:37] Starting transaction...
+[2025-05-15 21:17:37] Generated booking_id: 1747336657150
+[2025-05-15 21:17:37] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:17:45] POST request received in process_train_booking.php
+[2025-05-15 21:17:45] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:17:45] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:17:45] Starting transaction...
+[2025-05-15 21:17:45] Generated booking_id: 1747336665997
+[2025-05-15 21:17:45] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:18:25] POST request received in process_train_booking.php
+[2025-05-15 21:18:25] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:18:25] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:18:25] Starting transaction...
+[2025-05-15 21:18:25] Generated booking_id: 1747336705930
+[2025-05-15 21:18:25] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:19:27] POST request received in process_train_booking.php
+[2025-05-15 21:19:27] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 3 Tier","user_id":1}
+[2025-05-15 21:19:27] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:19:27] Starting transaction...
+[2025-05-15 21:19:27] Generated booking_id: 1747336767399
+[2025-05-15 21:19:27] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:19:27] Binding parameters with values: {"booking_id":1747336767399,"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-19","seat_count":1,"seat_type":"AC 3 Tier","total_fare":1180}
+[2025-05-15 21:19:27] Executing SQL statement...
+[2025-05-15 21:19:27] Error in booking process: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:19:27] Train booking error: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:20:17] POST request received in process_train_booking.php
+[2025-05-15 21:20:17] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC 2 Tier","user_id":1}
+[2025-05-15 21:20:17] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:20:17] Starting transaction...
+[2025-05-15 21:20:17] Generated booking_id: 1747336817491
+[2025-05-15 21:20:17] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:20:17] Binding parameters with values: {"booking_id":1747336817491,"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-19","seat_count":1,"seat_type":"AC 2 Tier","total_fare":1770}
+[2025-05-15 21:20:17] Executing SQL statement...
+[2025-05-15 21:20:17] Error in booking process: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:20:17] Train booking error: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:21:22] POST request received in process_train_booking.php
+[2025-05-15 21:21:22] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-19","seat_type":"AC First Class","user_id":1}
+[2025-05-15 21:21:22] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:21:22] Starting transaction...
+[2025-05-15 21:21:22] Generated booking_id: 1747336882204
+[2025-05-15 21:21:22] Successfully inserted into bookings table
+[2025-05-15 21:21:22] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:21:22] Binding parameters with values: {"booking_id":1747336882204,"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-19","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-15 21:21:22] Executing SQL statement...
+[2025-05-15 21:21:22] Error in booking process: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:21:22] Train booking error: Cannot add or update a child row: a foreign key constraint fails (`destin_ease`.`booking_details`, CONSTRAINT `booking_details_ibfk_1` FOREIGN KEY (`booking_id`) REFERENCES `bookings` (`id`) ON DELETE CASCADE)
+[2025-05-15 21:24:50] POST request received in process_train_booking.php
+[2025-05-15 21:24:50] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-20","seat_type":"AC First Class","user_id":1}
+[2025-05-15 21:24:50] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874"}
+[2025-05-15 21:24:50] Starting transaction...
+[2025-05-15 21:24:50] Generated booking_id: 1747337090833
+[2025-05-15 21:24:50] Successfully inserted into bookings table
+[2025-05-15 21:24:50] Last inserted booking ID: 10
+[2025-05-15 21:24:50] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:24:50] Binding parameters with values: {"booking_id":10,"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-20","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-15 21:24:50] Executing SQL statement...
+[2025-05-15 21:24:50] SQL statement executed successfully
+[2025-05-15 21:24:50] Updated available seats for train: 12426
+[2025-05-15 21:24:50] Transaction committed successfully
+[2025-05-15 21:24:50] Redirecting to success page with booking_id: 10
+[2025-05-15 21:24:50] train_booking_success.php loaded with booking_id: 10
+[2025-05-15 21:24:50] Fetching booking details for ID: 10
+[2025-05-15 21:24:50] Booking details found: {"id":7,"booking_id":10,"full_name":"Rushi_Raval","email":"rbr@gmail.com","phone":"1452369874","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source_station":"New Delhi","destination_station":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-20","seat_count":1,"seat_type":"AC First Class","fare":"2360.00","created_at":"2025-05-16 00:54:50"}
+[2025-05-15 21:43:55] POST request received in process_train_booking.php
+[2025-05-15 21:43:55] Form data received: {"train_number":"12295","train_name":"Sanghamitra Express","source":"Patna","destination":"Bangalore","journey_date":"2025-05-16","seat_type":"AC First Class","user_id":2}
+[2025-05-15 21:43:55] Fetching user details from database for user_id: 2
+[2025-05-15 21:43:55] User details fetched from database: {"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896"}
+[2025-05-15 21:43:55] User details found in session: {"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896"}
+[2025-05-15 21:43:55] Starting transaction...
+[2025-05-15 21:43:55] Generated booking_id: 1747338235704
+[2025-05-15 21:43:55] Successfully inserted into bookings table
+[2025-05-15 21:43:55] Last inserted booking ID: 11
+[2025-05-15 21:43:55] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:43:55] Binding parameters with values: {"booking_id":11,"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12295","train_name":"Sanghamitra Express","source":"Patna","destination":"Bangalore","departure_time":"19:55:00","arrival_time":"05:40:00","journey_date":"2025-05-16","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-15 21:43:55] Executing SQL statement...
+[2025-05-15 21:43:55] SQL statement executed successfully
+[2025-05-15 21:43:55] Updated available seats for train: 12295
+[2025-05-15 21:43:55] Transaction committed successfully
+[2025-05-15 21:43:55] Redirecting to success page with booking_id: 11
+[2025-05-15 21:43:55] train_booking_success.php loaded with booking_id: 11
+[2025-05-15 21:43:55] Fetching booking details for ID: 11
+[2025-05-15 21:43:55] Booking details found: {"id":8,"booking_id":11,"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12295","train_name":"Sanghamitra Express","source_station":"Patna","destination_station":"Bangalore","departure_time":"19:55:00","arrival_time":"05:40:00","journey_date":"2025-05-16","seat_count":1,"seat_type":"AC First Class","fare":"2360.00","created_at":"2025-05-16 01:13:55"}
+[2025-05-15 21:50:31] POST request received in process_train_booking.php
+[2025-05-15 21:50:31] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-21","seat_type":"AC First Class","user_id":2,"full_name":null,"email":null,"phone":null,"gender":null,"date_of_birth":null,"street_address":null,"city":null,"state":null,"zip_code":null}
+[2025-05-15 21:50:31] Fetching user details from database for user_id: 2
+[2025-05-15 21:50:31] User details fetched from database: {"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896"}
+[2025-05-15 21:50:31] User details found in session: {"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896"}
+[2025-05-15 21:50:31] Starting transaction...
+[2025-05-15 21:50:31] Generated booking_id: 1747338631996
+[2025-05-15 21:50:31] Successfully inserted into bookings table
+[2025-05-15 21:50:31] Last inserted booking ID: 12
+[2025-05-15 21:50:31] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:50:31] Binding parameters with values: {"booking_id":12,"full_name":null,"email":null,"phone":null,"gender":null,"date_of_birth":null,"street_address":null,"city":null,"state":null,"zip_code":null,"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-15 21:50:31] Executing SQL statement...
+[2025-05-15 21:50:31] Error in booking process: Column 'full_name' cannot be null
+[2025-05-15 21:50:31] Train booking error: Column 'full_name' cannot be null
+[2025-05-15 21:51:43] POST request received in process_train_booking.php
+[2025-05-15 21:51:43] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-21","seat_type":"AC 2 Tier","user_id":2,"full_name":null,"email":null,"phone":null,"gender":null,"date_of_birth":null,"street_address":null,"city":null,"state":null,"zip_code":null}
+[2025-05-15 21:51:43] Starting transaction...
+[2025-05-15 21:51:43] Generated booking_id: 1747338703694
+[2025-05-15 21:51:43] Successfully inserted into bookings table
+[2025-05-15 21:51:43] Last inserted booking ID: 13
+[2025-05-15 21:51:43] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:51:43] Binding parameters with values: {"booking_id":13,"full_name":null,"email":null,"phone":null,"gender":null,"date_of_birth":null,"street_address":null,"city":null,"state":null,"zip_code":null,"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC 2 Tier","total_fare":1770}
+[2025-05-15 21:51:43] Executing SQL statement...
+[2025-05-15 21:51:43] Error in booking process: Column 'full_name' cannot be null
+[2025-05-15 21:51:43] Train booking error: Column 'full_name' cannot be null
+[2025-05-15 21:53:14] POST request received in process_train_booking.php
+[2025-05-15 21:53:14] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-21","seat_type":"AC First Class","user_id":2}
+[2025-05-15 21:53:14] User details found in session: {"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896"}
+[2025-05-15 21:53:14] Starting transaction...
+[2025-05-15 21:53:14] Generated booking_id: 1747338794770
+[2025-05-15 21:53:14] Successfully inserted into bookings table
+[2025-05-15 21:53:14] Last inserted booking ID: 14
+[2025-05-15 21:53:14] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-15 21:53:14] Binding parameters with values: {"booking_id":14,"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-15 21:53:14] Executing SQL statement...
+[2025-05-15 21:53:14] SQL statement executed successfully
+[2025-05-15 21:53:14] Updated available seats for train: 12426
+[2025-05-15 21:53:14] Transaction committed successfully
+[2025-05-15 21:53:14] Redirecting to success page with booking_id: 14
+[2025-05-15 21:53:14] train_booking_success.php loaded with booking_id: 14
+[2025-05-15 21:53:14] Fetching booking details for ID: 14
+[2025-05-15 21:53:14] Booking details found: {"id":9,"booking_id":14,"full_name":"Chirag","email":"crg123@gmail.com","phone":"1236547896","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source_station":"New Delhi","destination_station":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC First Class","fare":"2360.00","created_at":"2025-05-16 01:23:14"}
+[2025-05-16 06:51:55] POST request received in process_train_booking.php
+[2025-05-16 06:51:55] Form data received: {"train_number":"12295","train_name":"Sanghamitra Express","source":"Patna","destination":"Bangalore","journey_date":"2025-05-24","seat_type":"AC 2 Tier","user_id":5}
+[2025-05-16 06:51:55] Fetching user details from database for user_id: 5
+[2025-05-16 06:51:55] User details fetched from database: {"full_name":"kalp","email":"kalp123@gmail.com","phone":"3698523699"}
+[2025-05-16 06:51:55] User details found in session: {"full_name":"kalp","email":"kalp123@gmail.com","phone":"3698523699"}
+[2025-05-16 06:51:55] Starting transaction...
+[2025-05-16 06:51:55] Generated booking_id: 1747371115543
+[2025-05-16 06:51:55] Successfully inserted into bookings table
+[2025-05-16 06:51:55] Last inserted booking ID: 15
+[2025-05-16 06:51:55] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-16 06:51:55] Binding parameters with values: {"booking_id":15,"full_name":"kalp","email":"kalp123@gmail.com","phone":"3698523699","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12295","train_name":"Sanghamitra Express","source":"Patna","destination":"Bangalore","departure_time":"19:55:00","arrival_time":"05:40:00","journey_date":"2025-05-24","seat_count":1,"seat_type":"AC 2 Tier","total_fare":1770}
+[2025-05-16 06:51:55] Executing SQL statement...
+[2025-05-16 06:51:55] SQL statement executed successfully
+[2025-05-16 06:51:55] Updated available seats for train: 12295
+[2025-05-16 06:51:55] Transaction committed successfully
+[2025-05-16 06:51:55] Redirecting to success page with booking_id: 15
+[2025-05-16 06:51:56] train_booking_success.php loaded with booking_id: 15
+[2025-05-16 06:51:56] Fetching booking details for ID: 15
+[2025-05-16 06:51:56] Booking details found: {"id":10,"booking_id":15,"full_name":"kalp","email":"kalp123@gmail.com","phone":"3698523699","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12295","train_name":"Sanghamitra Express","source_station":"Patna","destination_station":"Bangalore","departure_time":"19:55:00","arrival_time":"05:40:00","journey_date":"2025-05-24","seat_count":1,"seat_type":"AC 2 Tier","fare":"1770.00","created_at":"2025-05-16 10:21:55"}
+[2025-05-16 07:04:56] POST request received in process_train_booking.php
+[2025-05-16 07:04:56] Form data received: {"train_number":"12915","train_name":"Ashram Express","source":"Ahmedabad","destination":"Delhi","journey_date":"2025-05-22","seat_type":"AC First Class","user_id":5}
+[2025-05-16 07:04:56] Fetching user details from database for user_id: 5
+[2025-05-16 07:04:56] User details fetched from database: {"full_name":"kalpo","email":"kalp123@gmail.com","phone":"3698523699"}
+[2025-05-16 07:04:56] User details found in session: {"full_name":"kalpo","email":"kalp123@gmail.com","phone":"3698523699"}
+[2025-05-16 07:04:56] Starting transaction...
+[2025-05-16 07:04:56] Generated booking_id: 1747371896604
+[2025-05-16 07:04:56] Successfully inserted into bookings table
+[2025-05-16 07:04:56] Last inserted booking ID: 16
+[2025-05-16 07:04:56] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-16 07:04:56] Binding parameters with values: {"booking_id":16,"full_name":"kalpo","email":"kalp123@gmail.com","phone":"3698523699","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12915","train_name":"Ashram Express","source":"Ahmedabad","destination":"Delhi","departure_time":"18:30:00","arrival_time":"10:10:00","journey_date":"2025-05-22","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-16 07:04:56] Executing SQL statement...
+[2025-05-16 07:04:56] SQL statement executed successfully
+[2025-05-16 07:04:56] Updated available seats for train: 12915
+[2025-05-16 07:04:56] Transaction committed successfully
+[2025-05-16 07:04:56] Redirecting to success page with booking_id: 16
+[2025-05-16 07:04:56] train_booking_success.php loaded with booking_id: 16
+[2025-05-16 07:04:56] Fetching booking details for ID: 16
+[2025-05-16 07:04:56] Booking details found: {"id":11,"booking_id":16,"full_name":"kalpo","email":"kalp123@gmail.com","phone":"3698523699","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12915","train_name":"Ashram Express","source_station":"Ahmedabad","destination_station":"Delhi","departure_time":"18:30:00","arrival_time":"10:10:00","journey_date":"2025-05-22","seat_count":1,"seat_type":"AC First Class","fare":"2360.00","created_at":"2025-05-16 10:34:56"}
+[2025-05-17 06:56:25] POST request received in process_train_booking.php
+[2025-05-17 06:56:25] Form data received: {"train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","journey_date":"2025-05-21","seat_type":"AC First Class","user_id":1}
+[2025-05-17 06:56:25] Fetching user details from database for user_id: 1
+[2025-05-17 06:56:25] User details fetched from database: {"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874"}
+[2025-05-17 06:56:25] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874"}
+[2025-05-17 06:56:25] Starting transaction...
+[2025-05-17 06:56:25] Generated booking_id: 1747457785274
+[2025-05-17 06:56:25] Successfully inserted into bookings table
+[2025-05-17 06:56:25] Last inserted booking ID: 17
+[2025-05-17 06:56:25] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-17 06:56:25] Binding parameters with values: {"booking_id":17,"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source":"New Delhi","destination":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC First Class","total_fare":2360}
+[2025-05-17 06:56:25] Executing SQL statement...
+[2025-05-17 06:56:25] SQL statement executed successfully
+[2025-05-17 06:56:25] Updated available seats for train: 12426
+[2025-05-17 06:56:25] Transaction committed successfully
+[2025-05-17 06:56:25] Redirecting to success page with booking_id: 17
+[2025-05-17 06:56:25] train_booking_success.php loaded with booking_id: 17
+[2025-05-17 06:56:25] Fetching booking details for ID: 17
+[2025-05-17 06:56:25] Booking details found: {"id":12,"booking_id":17,"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12426","train_name":"Kerala Express","source_station":"New Delhi","destination_station":"Trivandrum","departure_time":"11:25:00","arrival_time":"13:15:00","journey_date":"2025-05-21","seat_count":1,"seat_type":"AC First Class","fare":"2360.00","created_at":"2025-05-17 10:26:25"}
+[2025-05-17 07:24:49] POST request received in process_train_booking.php
+[2025-05-17 07:24:49] Form data received: {"train_number":"12001","train_name":"Shatabdi Express","source":"New Delhi","destination":"Bhopal","journey_date":null,"seat_type":null,"user_id":1}
+[2025-05-17 07:24:49] Fetching user details from database for user_id: 1
+[2025-05-17 07:24:49] User details fetched from database: {"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874"}
+[2025-05-17 07:24:49] User details found in session: {"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874"}
+[2025-05-17 07:24:49] Starting transaction...
+[2025-05-17 07:24:49] Generated booking_id: 1747459489107
+[2025-05-17 07:24:49] Successfully inserted into bookings table
+[2025-05-17 07:24:49] Last inserted booking ID: 18
+[2025-05-17 07:24:49] Preparing SQL statement: INSERT INTO booking_details (
+            booking_id,
+            full_name,
+            email,
+            phone,
+            gender,
+            date_of_birth,
+            street_address,
+            city,
+            state,
+            zip_code,
+            train_number,
+            train_name,
+            source_station,
+            destination_station,
+            departure_time,
+            arrival_time,
+            journey_date,
+            seat_count,
+            seat_type,
+            fare
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-05-17 07:24:49] Binding parameters with values: {"booking_id":18,"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874","gender":"","date_of_birth":"","street_address":"","city":"","state":"","zip_code":"","train_number":"12001","train_name":"Shatabdi Express","source":"New Delhi","destination":"Bhopal","departure_time":"06:00:00","arrival_time":"14:00:00","journey_date":null,"seat_count":1,"seat_type":null,"total_fare":0}
+[2025-05-17 07:24:49] Executing SQL statement...
+[2025-05-17 07:24:49] SQL statement executed successfully
+[2025-05-17 07:24:49] Updated available seats for train: 12001
+[2025-05-17 07:24:49] Transaction committed successfully
+[2025-05-17 07:24:49] Redirecting to success page with booking_id: 18
+[2025-05-17 07:24:49] train_booking_success.php loaded with booking_id: 18
+[2025-05-17 07:24:49] Fetching booking details for ID: 18
+[2025-05-17 07:24:49] Booking details found: {"id":13,"booking_id":18,"full_name":"Rushi_Raval","email":"rbr@gmail.in","phone":"1452369874","gender":"","date_of_birth":"0000-00-00","street_address":"","city":"","state":"","zip_code":"","train_number":"12001","train_name":"Shatabdi Express","source_station":"New Delhi","destination_station":"Bhopal","departure_time":"06:00:00","arrival_time":"14:00:00","journey_date":null,"seat_count":1,"seat_type":null,"fare":"0.00","created_at":"2025-05-17 10:54:49"}
